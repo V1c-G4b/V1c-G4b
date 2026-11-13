@@ -6,10 +6,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=32&pause=1000&color=4C97FF&center=true&vCenter=true&width=600&lines=SYSTEM+ONLINE%3A+V1c-G4b;Booting+Engineering+Suite...;Mobile+Suit+Ready+for+Launch" alt="Typing SVG">
 </h1>
 
-<h3 align="center">Platform Engineer · Full-Stack Developer · Cloud Native Pilot</h3>
+<h3 align="center">Platform Engineer · Full-Stack Developer · Purple Team Cadet</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/victorgabrielengineer/">
+  <a href="https://www.linkedin.com/in/victorgabriel-engineer/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:victoroliveira104@gmail.com">
@@ -28,17 +28,28 @@
 
 > *"The only way to predict the future is to build it."*
 
-Software engineer based in **Sergipe, Brazil**, focused on building **scalable distributed systems**, **cloud-native infrastructure**, and **production-grade SaaS products**. I believe in code that is robust in performance, elegant in structure, and observable in production.
+Software engineer based in **Sergipe, Brazil**, focused on building **scalable distributed systems**, **cloud-native infrastructure**, and **production-grade SaaS products**. Now training on the security side too: attacking, detecting and responding in my own **purple team lab**, and bringing security into the delivery pipeline (**AppSecOps**). I believe in code that is robust in performance, elegant in structure, and observable in production.
 
 ```yaml
 status:        Building Platform Engineering tooling
 mission:       Bridge complex backend systems with great UX
 specialty:    [Go, Kubernetes, OpenShift, Cloud Native]
 philosophy:    Clean architecture · IaC everything · Ship daily
-currently:     Studying for DO280 (Red Hat OpenShift Admin)
+currently:     Purple Team lab + AppSecOps · Studying for DO280 (Red Hat OpenShift Admin)
 ```
 
 <br clear="right"/>
+
+---
+
+## FEATURED MISSIONS
+
+| Project | What it shows |
+|---|---|
+| [**diario-obras**](https://github.com/V1c-G4b/diario-obras) | Go API taken from Docker to Kubernetes: distroless image 600MB → 35MB, Helm, HPA, Terraform, in-cluster CI/CD with Tekton, Prometheus |
+| [**TicketApi**](https://github.com/V1c-G4b/TicketApi) | .NET 8 + Redis distributed lock + RabbitMQ + Go worker. k6: 1,000 concurrent requests, zero double bookings |
+| [**purple-team-lab**](https://github.com/V1c-G4b/purple-team-lab) | Attack, detect and respond on isolated VMs, mapped to MITRE ATT&CK and written up like incident reports |
+| [**gitprof-go-cli**](https://github.com/V1c-G4b/gitprof-go-cli) | Go CLI that binds each repo to a git identity and blocks commits with the wrong email |
 
 ---
 
@@ -94,6 +105,7 @@ currently:     Studying for DO280 (Red Hat OpenShift Admin)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 
 </details>
 
@@ -122,7 +134,8 @@ currently:     Studying for DO280 (Red Hat OpenShift Admin)
 + Building a Kubernetes Operator for PR Preview Environments (Kubebuilder + CRDs)
 + Studying for Red Hat DO280 — OpenShift Administration certification
 + Deepening Platform Engineering stack: ArgoCD, Crossplane, GitOps
-+ DevSecOps roadmap — using own SaaS products as practical labs
++ Purple Team lab: red attacks, blue detection and incident response, mapped to MITRE ATT&CK
++ AppSecOps / DevSecOps roadmap — using own SaaS products as practical labs
 ```
 
 ---
